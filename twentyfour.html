@@ -95,6 +95,7 @@
     color:#fff;font-weight:600;font-size:14.5px;padding:9px 16px;border-radius:10px;
     transition:transform .2s var(--ease),box-shadow .2s}
   .nav-cta:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(75,80,168,.34)}
+  .nav-cta.is-disabled{background:#E4E6F0;color:#9A9FB2;cursor:not-allowed;pointer-events:none;box-shadow:none;transform:none}
   @media(max-width:760px){.nav-links a:not(.nav-cta){display:none}}
 
   /* --- hero --- */
@@ -231,6 +232,7 @@
   .foot .fmeta{font-family:var(--font-mono);font-size:12px;color:var(--haze-dim);letter-spacing:.04em}
   .foot a.small{color:var(--haze);font-size:13.5px}
   .foot a.small:hover{color:var(--text)}
+  .foot .small.is-disabled{color:var(--haze-dim);cursor:not-allowed;pointer-events:none;opacity:.7}
 
   /* --- reveal --- */
   .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -277,7 +279,7 @@
       <a href="#showcase">Screens</a>
       <a href="#features">Features</a>
       <a href="#routine">How it works</a>
-      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.aksoft.twentyfour&hl=en" target="_blank" rel="noopener">Get the app</a>
+      <a class="nav-cta is-disabled" role="button" aria-disabled="true">Get the app</a>
     </div>
   </div>
 </nav>
@@ -425,7 +427,7 @@
       <span><b>twenty</b><em>four</em></span>
     </a>
     <span class="fmeta">your lifestyle productivity planner</span>
-    <a class="small" href="https://play.google.com/store/apps/details?id=com.aksoft.twentyfour&hl=en" target="_blank" rel="noopener">View on Google Play →</a>
+    <a class="small is-disabled" role="button" aria-disabled="true">View on Google Play →</a>
   </div>
 </footer>
 
