@@ -171,7 +171,7 @@
 
   /* --- showcase (staggered phones) --- */
   .showcase{position:relative}
-  .stage{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:end}
+  .stage{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;align-items:end}
   .frame{position:relative}
   .frame img{width:100%;filter:drop-shadow(0 26px 44px rgba(38,40,78,.24))}
   .frame:nth-child(even){transform:translateY(-34px)}
@@ -312,7 +312,7 @@
       </div>
 
       <div class="device-stage reveal">
-        <img class="phone" src="images/app/home.png" alt="twentyfour Day Progress screen with a daily progress bar, an hour rail, and a Next up banner" width="364" height="774" />
+        <img class="phone" src="images/app/home.png" alt="twentyfour Day Progress screen with a daily progress bar and an hour rail showing Call, Gym, and Meeting, and a streak banner" width="364" height="774" />
         <div class="badge">
           <span class="bars amber"><span></span><span></span><span></span></span>
           <span><span class="bt">next up</span><br><span class="bv">Work &middot; <i>09:00</i></span></span>
@@ -365,10 +365,11 @@
         <p>Every screen is built around one question: what does a good version of today look like &mdash; and are you living it?</p>
       </div>
       <div class="stage">
-        <div class="frame reveal"><img loading="lazy" src="images/app/plan.png" alt="Plan Your Day screen with a weekday tab bar and routine cards for Work, Gym, and Studying" width="362" height="775" /><span class="tag">Plan your week</span></div>
-        <div class="frame reveal"><img loading="lazy" src="images/app/stats.png" alt="Planned versus actual 24-hour rings with a per-routine breakdown table" width="362" height="775" /><span class="tag">Planned vs. actual</span></div>
-        <div class="frame reveal"><img loading="lazy" src="images/app/reminders.png" alt="Reminders screen with upcoming and completed reminders" width="362" height="775" /><span class="tag">Never forget</span></div>
+<div class="frame reveal"><img loading="lazy" src="images/app/events.png" alt="Events screen with an upcoming Meeting and an Add event button" width="362" height="775" /><span class="tag">Track events</span></div>
+        <div class="frame reveal"><img loading="lazy" src="images/app/routines.png" alt="Routines screen with a weekday tab bar and routine cards for Work, Gym, and Studying" width="362" height="775" /><span class="tag">Plan routines</span></div>
         <div class="frame reveal"><img loading="lazy" src="images/app/notes.png" alt="Notes screen with a chat-style quick note composer" width="362" height="775" /><span class="tag">Capture a note</span></div>
+        <div class="frame reveal"><img loading="lazy" src="images/app/today.png" alt="Today screen with a weekday strip, a 24-hour ring, and routine cards with a Log it button" width="362" height="775" /><span class="tag">Your day, logged</span></div>
+        <div class="frame reveal"><img loading="lazy" src="images/app/widget.png" alt="twentyfour home screen widget showing a 24-hour ring and the current routine with a Done button" width="362" height="775" /><span class="tag">On your home screen</span></div>
       </div>
     </div>
   </section>
